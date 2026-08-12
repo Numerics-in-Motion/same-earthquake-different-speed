@@ -1,0 +1,398 @@
+{
+  "period_s": {
+    "moment_frame": 3.7643165565251455,
+    "x_braced": 0.9940882798771498,
+    "diagrid": 1.8969155314795996,
+    "tapered_brace": 1.0067623049620928
+  },
+  "rounds": [
+    {
+      "centre_hz": 0.27,
+      "duration_s": 74.07407407407408,
+      "n_cycles": 20.0,
+      "pga_g": 0.04116632337891106,
+      "pgv_ms": 0.25,
+      "pgd_m": 0.19139250778924197,
+      "jma": "4",
+      "went_down": [
+        "moment_frame"
+      ]
+    },
+    {
+      "centre_hz": 0.53,
+      "duration_s": 37.73584905660377,
+      "n_cycles": 20.0,
+      "pga_g": 0.0867440858223418,
+      "pgv_ms": 0.24999999999999997,
+      "pgd_m": 0.15634800379061758,
+      "jma": "5-lower",
+      "went_down": [
+        "diagrid"
+      ]
+    },
+    {
+      "centre_hz": 1.0,
+      "duration_s": 20.0,
+      "n_cycles": 20.0,
+      "pga_g": 0.16116444271322797,
+      "pgv_ms": 0.25,
+      "pgd_m": 0.0866149868851745,
+      "jma": "5-upper",
+      "went_down": [
+        "diagrid"
+      ]
+    },
+    {
+      "centre_hz": 2.0,
+      "duration_s": 10.0,
+      "n_cycles": 20.0,
+      "pga_g": 0.33766602778685506,
+      "pgv_ms": 0.25,
+      "pgd_m": 0.023565818381274348,
+      "jma": "6-upper",
+      "went_down": []
+    }
+  ],
+  "pgv_ms": 0.25,
+  "cycles": 20.0,
+  "cases": {
+    "moment_frame": {
+      "0.27": {
+        "max_drift_ratio": 0.025049366717849,
+        "max_utilisation": 1.0,
+        "collapsed": true,
+        "collapse_time_s": 11.775,
+        "collapse_reason": "excessive_drift",
+        "n_failed_members": 4
+      },
+      "0.53": {
+        "max_drift_ratio": 0.011360251021158391,
+        "max_utilisation": 0.8373538734232666,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      },
+      "1.00": {
+        "max_drift_ratio": 0.013606244812120666,
+        "max_utilisation": 0.9927729765631019,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      },
+      "2.00": {
+        "max_drift_ratio": 0.008034183964038813,
+        "max_utilisation": 0.6930196888865707,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      }
+    },
+    "x_braced": {
+      "0.27": {
+        "max_drift_ratio": 0.0004819728263397379,
+        "max_utilisation": 0.12203696110358854,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      },
+      "0.53": {
+        "max_drift_ratio": 0.0014502239189096218,
+        "max_utilisation": 0.35407507762371504,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      },
+      "1.00": {
+        "max_drift_ratio": 0.012376197350002139,
+        "max_utilisation": 1.0,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 5
+      },
+      "2.00": {
+        "max_drift_ratio": 0.0019510348940762283,
+        "max_utilisation": 0.31506751292466695,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      }
+    },
+    "diagrid": {
+      "0.27": {
+        "max_drift_ratio": 0.007421868425117215,
+        "max_utilisation": 0.8289503037435417,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      },
+      "0.53": {
+        "max_drift_ratio": 0.02510929461541984,
+        "max_utilisation": 1.0,
+        "collapsed": true,
+        "collapse_time_s": 5.01,
+        "collapse_reason": "excessive_drift",
+        "n_failed_members": 5
+      },
+      "1.00": {
+        "max_drift_ratio": 0.025027800071306137,
+        "max_utilisation": 1.0,
+        "collapsed": true,
+        "collapse_time_s": 3.71,
+        "collapse_reason": "excessive_drift",
+        "n_failed_members": 8
+      },
+      "2.00": {
+        "max_drift_ratio": 0.006150719539109558,
+        "max_utilisation": 0.5295431657760282,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      }
+    },
+    "tapered_brace": {
+      "0.27": {
+        "max_drift_ratio": 0.0005383347590449509,
+        "max_utilisation": 0.11263066799251821,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      },
+      "0.53": {
+        "max_drift_ratio": 0.001670025716172753,
+        "max_utilisation": 0.3334099063155943,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      },
+      "1.00": {
+        "max_drift_ratio": 0.022467217505508598,
+        "max_utilisation": 1.0,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 5
+      },
+      "2.00": {
+        "max_drift_ratio": 0.0021229902869009526,
+        "max_utilisation": 0.2721429325087859,
+        "collapsed": false,
+        "collapse_time_s": null,
+        "collapse_reason": null,
+        "n_failed_members": 0
+      }
+    }
+  },
+  "response_curve": {
+    "moment_frame": [
+      {
+        "hz": 0.2,
+        "drift": 0.0011345193234317767,
+        "collapsed": false
+      },
+      {
+        "hz": 0.27,
+        "drift": 0.003989469011355623,
+        "collapsed": false
+      },
+      {
+        "hz": 0.4,
+        "drift": 0.0015913625015039688,
+        "collapsed": false
+      },
+      {
+        "hz": 0.53,
+        "drift": 0.0011360251021152144,
+        "collapsed": false
+      },
+      {
+        "hz": 0.7,
+        "drift": 0.0013262673895495726,
+        "collapsed": false
+      },
+      {
+        "hz": 1.0,
+        "drift": 0.0013606244812123052,
+        "collapsed": false
+      },
+      {
+        "hz": 1.4,
+        "drift": 0.0007709353762387705,
+        "collapsed": false
+      },
+      {
+        "hz": 2.0,
+        "drift": 0.0008034183964039151,
+        "collapsed": false
+      }
+    ],
+    "x_braced": [
+      {
+        "hz": 0.2,
+        "drift": 2.7671468392462955e-05,
+        "collapsed": false
+      },
+      {
+        "hz": 0.27,
+        "drift": 4.819728263398089e-05,
+        "collapsed": false
+      },
+      {
+        "hz": 0.4,
+        "drift": 6.78227649492505e-05,
+        "collapsed": false
+      },
+      {
+        "hz": 0.53,
+        "drift": 0.0001450223918909827,
+        "collapsed": false
+      },
+      {
+        "hz": 0.7,
+        "drift": 0.0002862530321765009,
+        "collapsed": false
+      },
+      {
+        "hz": 1.0,
+        "drift": 0.0006887200513559788,
+        "collapsed": false
+      },
+      {
+        "hz": 1.4,
+        "drift": 0.0005707737102141053,
+        "collapsed": false
+      },
+      {
+        "hz": 2.0,
+        "drift": 0.00019510348940765288,
+        "collapsed": false
+      }
+    ],
+    "diagrid": [
+      {
+        "hz": 0.2,
+        "drift": 0.00031900097912662543,
+        "collapsed": false
+      },
+      {
+        "hz": 0.27,
+        "drift": 0.0007421868425122747,
+        "collapsed": false
+      },
+      {
+        "hz": 0.4,
+        "drift": 0.002488515082764549,
+        "collapsed": false
+      },
+      {
+        "hz": 0.53,
+        "drift": 0.006285996120094203,
+        "collapsed": false
+      },
+      {
+        "hz": 0.7,
+        "drift": 0.006702681702920673,
+        "collapsed": false
+      },
+      {
+        "hz": 1.0,
+        "drift": 0.003619557012543647,
+        "collapsed": false
+      },
+      {
+        "hz": 1.4,
+        "drift": 0.001919499299700474,
+        "collapsed": false
+      },
+      {
+        "hz": 2.0,
+        "drift": 0.0006150719539108282,
+        "collapsed": false
+      }
+    ],
+    "tapered_brace": [
+      {
+        "hz": 0.2,
+        "drift": 3.084409030280769e-05,
+        "collapsed": false
+      },
+      {
+        "hz": 0.27,
+        "drift": 5.3833475904493986e-05,
+        "collapsed": false
+      },
+      {
+        "hz": 0.4,
+        "drift": 7.583653174319948e-05,
+        "collapsed": false
+      },
+      {
+        "hz": 0.53,
+        "drift": 0.0001670025716172977,
+        "collapsed": false
+      },
+      {
+        "hz": 0.7,
+        "drift": 0.0003398204528871775,
+        "collapsed": false
+      },
+      {
+        "hz": 1.0,
+        "drift": 0.0008083675212623972,
+        "collapsed": false
+      },
+      {
+        "hz": 1.4,
+        "drift": 0.000621056391597544,
+        "collapsed": false
+      },
+      {
+        "hz": 2.0,
+        "drift": 0.00021229902869011156,
+        "collapsed": false
+      }
+    ]
+  },
+  "validation": [
+    {
+      "check": "every round carries the same peak ground velocity",
+      "passed": true,
+      "detail": "0.250 m/s"
+    },
+    {
+      "check": "every round carries the same number of shakes",
+      "passed": true,
+      "detail": "20 cycles, 74 s down to 10 s"
+    },
+    {
+      "check": "PGA rises and PGD falls with frequency, as v*w and v/w",
+      "passed": true,
+      "detail": "PGA within 5.4% of v*w"
+    },
+    {
+      "check": "all four towers hold the same steel volume",
+      "passed": true,
+      "detail": "2.00 m3 each"
+    },
+    {
+      "check": "each tower responds most at its OWN frequency (ratio)",
+      "passed": true,
+      "detail": "worst DIAGRID x1.33"
+    },
+    {
+      "check": "the integrator reproduces SDOF resonance = 1/(2xi)",
+      "passed": true,
+      "detail": "16.67 vs 16.67"
+    }
+  ]
+}
